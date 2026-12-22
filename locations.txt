@@ -1,0 +1,18 @@
+# id|name|type
+0|Main Gate|gate
+1|Security Office|station
+2|Admin Block|block
+3|Academic Block 1|block
+4|Academic Block 2|block
+5|Library|block
+6|Cafeteria|block
+7|Boys Hostel|block
+8|Girls Hostel|block
+9|Sports Ground|block
+10|Parking|block
+11|Campus Medical Centre|station
+12|Park Road Junction|junction
+13|Hospital A|hospital
+14|Hospital B|hospital
+15|Fire Station|station
+16|Police Station|station
